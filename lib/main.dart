@@ -34,7 +34,7 @@ class MainApp extends StatelessWidget {
         ),
             ),
 
-
+           //charger un lien dans net
             SizedBox( height: 20),
             Image.network('https://picsum.photos/200' ,width: 200),
 
@@ -42,6 +42,19 @@ class MainApp extends StatelessWidget {
             Text('Découvrez comment construire une interface simple et élégante.',
             textAlign: TextAlign.center,
             style: TextStyle(fontSize: 16),),
+
+
+             //Manipulation des deferent button 
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              children: [
+                ElevatedButton(onPressed: () {print("Tu as cliquer pour savoir plus ");},
+                 child:Text("Commancer ")),
+                OutlinedButton(onPressed: (){print("tu as cliquer");},
+                 child: Text("En savoir"))
+              ],
+
+            )
            
 
 
